@@ -2460,7 +2460,7 @@ $("pixel-file").onchange = async (event) => {
 
 const aiDialog = $("office-ai-dialog"), aiModel = $("office-ai-model"), aiStatus = $("office-ai-status");
 let aiChatId = null, aiBusy = false;
-const AI_EXAMPLES = ["Nenn jeden Agenten „52 Bombaclat Chicken Nuggets“", "Pixel mir einen Skin für „Pizza Pete“", "Erstelle ein Design in warmen Orangetönen"];
+const AI_EXAMPLES = ["Gib jeder Figur den Namen „Agent {n}“", "Zeichne einen Pixel-Skin für „Nova“", "Erstelle ein Design in warmen Orangetönen"];
 function showAiIntro() {
   const intro = el("div", "ai-intro");
   intro.append(el("p", "", t("Ich ändere Namen, Skins und Designs im Büro. Vorschläge werden erst übernommen, wenn du sie bestätigst.")));
@@ -2709,7 +2709,7 @@ const EN = {
   "Leisten": "Bars", "Schatten": "Shadow", "Akzent": "Accent", "Akzentrand": "Accent border", "Eigene Nachricht": "Own message",
   "Die Büro-KI braucht den lokalen T3-Server.": "The office AI needs the local T3 server.", "Schreibt …": "Typing …", "T3-Modelle werden geladen …": "Loading T3 models …",
   "Ich ändere Namen, Skins und Designs im Büro. Vorschläge werden erst übernommen, wenn du sie bestätigst.": "I change names, skins and themes in the office. Suggestions are only applied once you confirm them.",
-  "Nenn jeden Agenten „52 Bombaclat Chicken Nuggets“": "Name every agent “52 Bombaclat Chicken Nuggets”", "Pixel mir einen Skin für „Pizza Pete“": "Pixel me a skin for “Pizza Pete”", "Erstelle ein Design in warmen Orangetönen": "Create a theme in warm orange tones",
+  "Gib jeder Figur den Namen „Agent {n}“": "Name each character “Agent {n}”", "Zeichne einen Pixel-Skin für „Nova“": "Draw a pixel skin for “Nova”", "Erstelle ein Design in warmen Orangetönen": "Create a theme in warm orange tones",
   "Namensliste mit": "Name list with", "Einträgen": "entries", "Namensregel": "Name rule", "Namensregel deaktivieren": "Turn off name rule", "Skin für": "Skin for", "Pixel-Skin für": "Pixel skin for", "Namenpaket": "Name pack",
   "Änderung übernehmen": "Apply change", "Übernommen": "Applied",
   "Büro": "Office", "Gruppen": "Groups", "Neutral": "Neutral", "Männlich": "Male", "Weiblich": "Female", "Geschlecht des Skins": "Skin gender", "Geschlecht der Namen": "Gender of the names",
